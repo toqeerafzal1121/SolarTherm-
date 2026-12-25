@@ -1,0 +1,1270 @@
+{
+  "source": "NASA POWER 2020-2025 Monthly Aggregation",
+  "sites": {
+    "bhuj_kutch": {
+      "id": "bhuj_kutch",
+      "name": "Rann of Kutch / Bhuj (Coastal Heat & Humid)",
+      "elevation": 110,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": 11.3,
+          "meanMaxTempC": 26.0,
+          "meanSolarKwhM2": 4.44,
+          "meanWindMs": 3.85,
+          "meanRhPct": 48.0
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": 15.2,
+          "meanMaxTempC": 30.7,
+          "meanSolarKwhM2": 5.3,
+          "meanWindMs": 3.68,
+          "meanRhPct": 49.4
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": 19.3,
+          "meanMaxTempC": 34.0,
+          "meanSolarKwhM2": 6.17,
+          "meanWindMs": 4.05,
+          "meanRhPct": 50.1
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": 23.1,
+          "meanMaxTempC": 36.9,
+          "meanSolarKwhM2": 6.77,
+          "meanWindMs": 4.9,
+          "meanRhPct": 57.5
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": 26.2,
+          "meanMaxTempC": 36.9,
+          "meanSolarKwhM2": 6.89,
+          "meanWindMs": 6.23,
+          "meanRhPct": 63.9
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": 27.7,
+          "meanMaxTempC": 34.6,
+          "meanSolarKwhM2": 5.93,
+          "meanWindMs": 6.42,
+          "meanRhPct": 70.3
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": 26.7,
+          "meanMaxTempC": 31.3,
+          "meanSolarKwhM2": 4.56,
+          "meanWindMs": 6.2,
+          "meanRhPct": 82.9
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": 25.6,
+          "meanMaxTempC": 30.5,
+          "meanSolarKwhM2": 4.47,
+          "meanWindMs": 6.05,
+          "meanRhPct": 83.0
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": 24.9,
+          "meanMaxTempC": 31.0,
+          "meanSolarKwhM2": 5.28,
+          "meanWindMs": 4.31,
+          "meanRhPct": 82.4
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": 22.1,
+          "meanMaxTempC": 32.2,
+          "meanSolarKwhM2": 5.34,
+          "meanWindMs": 3.07,
+          "meanRhPct": 71.1
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": 17.7,
+          "meanMaxTempC": 30.4,
+          "meanSolarKwhM2": 4.53,
+          "meanWindMs": 2.86,
+          "meanRhPct": 57.5
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": 13.2,
+          "meanMaxTempC": 27.4,
+          "meanSolarKwhM2": 4.14,
+          "meanWindMs": 3.66,
+          "meanRhPct": 51.8
+        }
+      ]
+    },
+    "cherrapunji_monsoon": {
+      "id": "cherrapunji_monsoon",
+      "name": "Cherrapunji / NE Monsoon Sector (Heavy Rain)",
+      "elevation": 1484,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": 4.3,
+          "meanMaxTempC": 15.7,
+          "meanSolarKwhM2": 3.69,
+          "meanWindMs": 1.86,
+          "meanRhPct": 79.5
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": 5.3,
+          "meanMaxTempC": 17.0,
+          "meanSolarKwhM2": 4.24,
+          "meanWindMs": 2.21,
+          "meanRhPct": 71.4
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": 9.5,
+          "meanMaxTempC": 20.7,
+          "meanSolarKwhM2": 5.02,
+          "meanWindMs": 2.57,
+          "meanRhPct": 68.8
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": 13.0,
+          "meanMaxTempC": 22.6,
+          "meanSolarKwhM2": 5.36,
+          "meanWindMs": 2.72,
+          "meanRhPct": 76.5
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": 15.4,
+          "meanMaxTempC": 23.1,
+          "meanSolarKwhM2": 4.5,
+          "meanWindMs": 2.79,
+          "meanRhPct": 84.6
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": 17.9,
+          "meanMaxTempC": 23.5,
+          "meanSolarKwhM2": 3.71,
+          "meanWindMs": 3.58,
+          "meanRhPct": 91.2
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": 18.4,
+          "meanMaxTempC": 24.1,
+          "meanSolarKwhM2": 4.02,
+          "meanWindMs": 3.03,
+          "meanRhPct": 91.6
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": 18.1,
+          "meanMaxTempC": 23.8,
+          "meanSolarKwhM2": 3.95,
+          "meanWindMs": 2.97,
+          "meanRhPct": 91.9
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": 17.5,
+          "meanMaxTempC": 24.0,
+          "meanSolarKwhM2": 4.05,
+          "meanWindMs": 2.24,
+          "meanRhPct": 90.0
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": 14.8,
+          "meanMaxTempC": 22.5,
+          "meanSolarKwhM2": 3.96,
+          "meanWindMs": 1.92,
+          "meanRhPct": 87.0
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": 9.4,
+          "meanMaxTempC": 19.6,
+          "meanSolarKwhM2": 4.36,
+          "meanWindMs": 1.63,
+          "meanRhPct": 80.1
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": 6.2,
+          "meanMaxTempC": 16.8,
+          "meanSolarKwhM2": 3.76,
+          "meanWindMs": 1.54,
+          "meanRhPct": 79.8
+        }
+      ]
+    },
+    "diskit": {
+      "id": "diskit",
+      "name": "Diskit / Nubra Valley",
+      "elevation": 3048,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": -13.3,
+          "meanMaxTempC": -1.4,
+          "meanSolarKwhM2": 3.03,
+          "meanWindMs": 1.99,
+          "meanRhPct": 72.3
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": -13.3,
+          "meanMaxTempC": -0.1,
+          "meanSolarKwhM2": 4.1,
+          "meanWindMs": 2.04,
+          "meanRhPct": 79.4
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": -8.3,
+          "meanMaxTempC": 4.3,
+          "meanSolarKwhM2": 5.5,
+          "meanWindMs": 2.03,
+          "meanRhPct": 77.5
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": -0.6,
+          "meanMaxTempC": 9.6,
+          "meanSolarKwhM2": 6.38,
+          "meanWindMs": 1.98,
+          "meanRhPct": 63.4
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": 5.9,
+          "meanMaxTempC": 15.6,
+          "meanSolarKwhM2": 6.98,
+          "meanWindMs": 2.05,
+          "meanRhPct": 56.1
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": 9.0,
+          "meanMaxTempC": 20.6,
+          "meanSolarKwhM2": 7.03,
+          "meanWindMs": 2.08,
+          "meanRhPct": 54.3
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": 12.9,
+          "meanMaxTempC": 25.9,
+          "meanSolarKwhM2": 6.64,
+          "meanWindMs": 2.12,
+          "meanRhPct": 53.8
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": 12.9,
+          "meanMaxTempC": 26.3,
+          "meanSolarKwhM2": 6.03,
+          "meanWindMs": 2.08,
+          "meanRhPct": 52.3
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": 9.0,
+          "meanMaxTempC": 22.4,
+          "meanSolarKwhM2": 5.71,
+          "meanWindMs": 2.06,
+          "meanRhPct": 46.2
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": 3.3,
+          "meanMaxTempC": 13.4,
+          "meanSolarKwhM2": 4.39,
+          "meanWindMs": 2.03,
+          "meanRhPct": 45.0
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": -3.7,
+          "meanMaxTempC": 6.6,
+          "meanSolarKwhM2": 3.52,
+          "meanWindMs": 1.84,
+          "meanRhPct": 49.9
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": -9.0,
+          "meanMaxTempC": 1.6,
+          "meanSolarKwhM2": 2.86,
+          "meanWindMs": 1.91,
+          "meanRhPct": 58.6
+        }
+      ]
+    },
+    "dras": {
+      "id": "dras",
+      "name": "Dras (Second Coldest Inhabited)",
+      "elevation": 3280,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": -15.1,
+          "meanMaxTempC": -2.9,
+          "meanSolarKwhM2": 2.66,
+          "meanWindMs": 2.4,
+          "meanRhPct": 80.6
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": -13.8,
+          "meanMaxTempC": -1.5,
+          "meanSolarKwhM2": 3.74,
+          "meanWindMs": 2.59,
+          "meanRhPct": 83.4
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": -8.5,
+          "meanMaxTempC": 2.1,
+          "meanSolarKwhM2": 4.71,
+          "meanWindMs": 2.49,
+          "meanRhPct": 83.0
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": -2.0,
+          "meanMaxTempC": 6.8,
+          "meanSolarKwhM2": 5.83,
+          "meanWindMs": 2.27,
+          "meanRhPct": 74.5
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": 3.0,
+          "meanMaxTempC": 12.1,
+          "meanSolarKwhM2": 6.19,
+          "meanWindMs": 2.21,
+          "meanRhPct": 72.1
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": 6.2,
+          "meanMaxTempC": 16.9,
+          "meanSolarKwhM2": 6.65,
+          "meanWindMs": 2.24,
+          "meanRhPct": 70.5
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": 10.1,
+          "meanMaxTempC": 21.2,
+          "meanSolarKwhM2": 5.89,
+          "meanWindMs": 2.4,
+          "meanRhPct": 72.7
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": 9.7,
+          "meanMaxTempC": 21.5,
+          "meanSolarKwhM2": 5.68,
+          "meanWindMs": 2.43,
+          "meanRhPct": 73.0
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": 6.1,
+          "meanMaxTempC": 18.8,
+          "meanSolarKwhM2": 5.56,
+          "meanWindMs": 2.32,
+          "meanRhPct": 69.3
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": 0.5,
+          "meanMaxTempC": 11.0,
+          "meanSolarKwhM2": 4.42,
+          "meanWindMs": 2.18,
+          "meanRhPct": 63.6
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": -6.8,
+          "meanMaxTempC": 4.4,
+          "meanSolarKwhM2": 3.43,
+          "meanWindMs": 2.04,
+          "meanRhPct": 65.0
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": -11.3,
+          "meanMaxTempC": -0.1,
+          "meanSolarKwhM2": 2.79,
+          "meanWindMs": 2.17,
+          "meanRhPct": 68.3
+        }
+      ]
+    },
+    "jaisalmer": {
+      "id": "jaisalmer",
+      "name": "Jaisalmer / Thar Desert (Hot Arid)",
+      "elevation": 225,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": 8.7,
+          "meanMaxTempC": 23.1,
+          "meanSolarKwhM2": 4.14,
+          "meanWindMs": 2.99,
+          "meanRhPct": 36.7
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": 13.2,
+          "meanMaxTempC": 28.9,
+          "meanSolarKwhM2": 5.19,
+          "meanWindMs": 3.04,
+          "meanRhPct": 27.5
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": 18.3,
+          "meanMaxTempC": 33.5,
+          "meanSolarKwhM2": 6.12,
+          "meanWindMs": 3.34,
+          "meanRhPct": 28.1
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": 23.4,
+          "meanMaxTempC": 39.0,
+          "meanSolarKwhM2": 6.86,
+          "meanWindMs": 3.59,
+          "meanRhPct": 24.3
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": 26.9,
+          "meanMaxTempC": 41.9,
+          "meanSolarKwhM2": 7.1,
+          "meanWindMs": 4.96,
+          "meanRhPct": 31.8
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": 28.5,
+          "meanMaxTempC": 40.8,
+          "meanSolarKwhM2": 6.81,
+          "meanWindMs": 5.85,
+          "meanRhPct": 44.7
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": 28.5,
+          "meanMaxTempC": 37.9,
+          "meanSolarKwhM2": 5.71,
+          "meanWindMs": 5.15,
+          "meanRhPct": 58.9
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": 26.5,
+          "meanMaxTempC": 36.3,
+          "meanSolarKwhM2": 5.45,
+          "meanWindMs": 5.37,
+          "meanRhPct": 63.0
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": 25.6,
+          "meanMaxTempC": 36.7,
+          "meanSolarKwhM2": 5.79,
+          "meanWindMs": 3.84,
+          "meanRhPct": 58.8
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": 21.6,
+          "meanMaxTempC": 35.5,
+          "meanSolarKwhM2": 5.32,
+          "meanWindMs": 2.91,
+          "meanRhPct": 40.8
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": 16.2,
+          "meanMaxTempC": 30.6,
+          "meanSolarKwhM2": 4.31,
+          "meanWindMs": 2.7,
+          "meanRhPct": 33.1
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": 11.0,
+          "meanMaxTempC": 25.6,
+          "meanSolarKwhM2": 3.92,
+          "meanWindMs": 2.95,
+          "meanRhPct": 31.7
+        }
+      ]
+    },
+    "jammu_plains": {
+      "id": "jammu_plains",
+      "name": "Jammu / Akhnoor Forward Sector (Hot Sub-Tropical)",
+      "elevation": 327,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": 8.9,
+          "meanMaxTempC": 18.8,
+          "meanSolarKwhM2": 2.65,
+          "meanWindMs": 2.0,
+          "meanRhPct": 58.4
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": 11.2,
+          "meanMaxTempC": 22.3,
+          "meanSolarKwhM2": 4.03,
+          "meanWindMs": 2.33,
+          "meanRhPct": 55.1
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": 15.4,
+          "meanMaxTempC": 27.5,
+          "meanSolarKwhM2": 5.12,
+          "meanWindMs": 2.55,
+          "meanRhPct": 55.0
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": 20.0,
+          "meanMaxTempC": 33.5,
+          "meanSolarKwhM2": 6.34,
+          "meanWindMs": 2.63,
+          "meanRhPct": 45.3
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": 24.5,
+          "meanMaxTempC": 38.0,
+          "meanSolarKwhM2": 6.85,
+          "meanWindMs": 2.65,
+          "meanRhPct": 40.4
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": 28.0,
+          "meanMaxTempC": 40.1,
+          "meanSolarKwhM2": 6.89,
+          "meanWindMs": 2.5,
+          "meanRhPct": 41.7
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": 27.6,
+          "meanMaxTempC": 35.3,
+          "meanSolarKwhM2": 5.37,
+          "meanWindMs": 2.18,
+          "meanRhPct": 70.8
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": 26.2,
+          "meanMaxTempC": 32.7,
+          "meanSolarKwhM2": 5.31,
+          "meanWindMs": 2.03,
+          "meanRhPct": 81.1
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": 24.6,
+          "meanMaxTempC": 31.7,
+          "meanSolarKwhM2": 5.43,
+          "meanWindMs": 1.75,
+          "meanRhPct": 78.3
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": 20.1,
+          "meanMaxTempC": 29.7,
+          "meanSolarKwhM2": 4.95,
+          "meanWindMs": 1.95,
+          "meanRhPct": 61.3
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": 15.2,
+          "meanMaxTempC": 25.4,
+          "meanSolarKwhM2": 3.73,
+          "meanWindMs": 1.93,
+          "meanRhPct": 52.3
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": 11.2,
+          "meanMaxTempC": 21.5,
+          "meanSolarKwhM2": 3.01,
+          "meanWindMs": 1.83,
+          "meanRhPct": 49.2
+        }
+      ]
+    },
+    "kargil": {
+      "id": "kargil",
+      "name": "Kargil (Suru Basin)",
+      "elevation": 2676,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": -11.9,
+          "meanMaxTempC": 1.4,
+          "meanSolarKwhM2": 2.85,
+          "meanWindMs": 2.11,
+          "meanRhPct": 73.1
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": -10.7,
+          "meanMaxTempC": 2.9,
+          "meanSolarKwhM2": 3.73,
+          "meanWindMs": 2.18,
+          "meanRhPct": 76.3
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": -4.6,
+          "meanMaxTempC": 7.2,
+          "meanSolarKwhM2": 5.0,
+          "meanWindMs": 2.12,
+          "meanRhPct": 73.9
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": 2.6,
+          "meanMaxTempC": 12.4,
+          "meanSolarKwhM2": 6.02,
+          "meanWindMs": 1.97,
+          "meanRhPct": 63.9
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": 7.6,
+          "meanMaxTempC": 17.5,
+          "meanSolarKwhM2": 6.72,
+          "meanWindMs": 2.02,
+          "meanRhPct": 62.3
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": 10.6,
+          "meanMaxTempC": 22.2,
+          "meanSolarKwhM2": 6.88,
+          "meanWindMs": 2.05,
+          "meanRhPct": 61.5
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": 14.6,
+          "meanMaxTempC": 27.0,
+          "meanSolarKwhM2": 6.3,
+          "meanWindMs": 2.1,
+          "meanRhPct": 62.0
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": 14.4,
+          "meanMaxTempC": 27.6,
+          "meanSolarKwhM2": 6.07,
+          "meanWindMs": 2.12,
+          "meanRhPct": 61.3
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": 10.6,
+          "meanMaxTempC": 24.4,
+          "meanSolarKwhM2": 5.88,
+          "meanWindMs": 2.08,
+          "meanRhPct": 57.1
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": 4.7,
+          "meanMaxTempC": 16.1,
+          "meanSolarKwhM2": 4.62,
+          "meanWindMs": 1.97,
+          "meanRhPct": 52.5
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": -2.1,
+          "meanMaxTempC": 9.3,
+          "meanSolarKwhM2": 3.66,
+          "meanWindMs": 1.88,
+          "meanRhPct": 54.5
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": -7.2,
+          "meanMaxTempC": 4.6,
+          "meanSolarKwhM2": 2.93,
+          "meanWindMs": 1.98,
+          "meanRhPct": 59.1
+        }
+      ]
+    },
+    "leh": {
+      "id": "leh",
+      "name": "Leh (Central Ladakh)",
+      "elevation": 3505,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": -18.2,
+          "meanMaxTempC": -3.4,
+          "meanSolarKwhM2": 3.03,
+          "meanWindMs": 2.56,
+          "meanRhPct": 73.4
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": -18.1,
+          "meanMaxTempC": -2.3,
+          "meanSolarKwhM2": 4.1,
+          "meanWindMs": 2.59,
+          "meanRhPct": 80.2
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": -13.2,
+          "meanMaxTempC": 1.9,
+          "meanSolarKwhM2": 5.5,
+          "meanWindMs": 2.55,
+          "meanRhPct": 78.4
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": -4.4,
+          "meanMaxTempC": 7.1,
+          "meanSolarKwhM2": 6.38,
+          "meanWindMs": 2.41,
+          "meanRhPct": 65.4
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": 2.5,
+          "meanMaxTempC": 12.9,
+          "meanSolarKwhM2": 6.98,
+          "meanWindMs": 2.5,
+          "meanRhPct": 59.3
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": 6.2,
+          "meanMaxTempC": 18.4,
+          "meanSolarKwhM2": 7.03,
+          "meanWindMs": 2.57,
+          "meanRhPct": 56.9
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": 10.0,
+          "meanMaxTempC": 23.6,
+          "meanSolarKwhM2": 6.64,
+          "meanWindMs": 2.54,
+          "meanRhPct": 57.0
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": 10.0,
+          "meanMaxTempC": 23.8,
+          "meanSolarKwhM2": 6.03,
+          "meanWindMs": 2.46,
+          "meanRhPct": 56.8
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": 5.9,
+          "meanMaxTempC": 20.2,
+          "meanSolarKwhM2": 5.71,
+          "meanWindMs": 2.46,
+          "meanRhPct": 50.8
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": 0.1,
+          "meanMaxTempC": 11.4,
+          "meanSolarKwhM2": 4.39,
+          "meanWindMs": 2.46,
+          "meanRhPct": 48.2
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": -7.2,
+          "meanMaxTempC": 4.8,
+          "meanSolarKwhM2": 3.52,
+          "meanWindMs": 2.33,
+          "meanRhPct": 52.5
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": -12.8,
+          "meanMaxTempC": -0.1,
+          "meanSolarKwhM2": 2.86,
+          "meanWindMs": 2.49,
+          "meanRhPct": 59.7
+        }
+      ]
+    },
+    "nyoma": {
+      "id": "nyoma",
+      "name": "Nyoma (Changthang Plateau)",
+      "elevation": 4180,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": -21.2,
+          "meanMaxTempC": -6.4,
+          "meanSolarKwhM2": 2.97,
+          "meanWindMs": 3.53,
+          "meanRhPct": 76.2
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": -21.1,
+          "meanMaxTempC": -5.2,
+          "meanSolarKwhM2": 3.82,
+          "meanWindMs": 3.53,
+          "meanRhPct": 80.0
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": -16.5,
+          "meanMaxTempC": -0.8,
+          "meanSolarKwhM2": 5.2,
+          "meanWindMs": 3.45,
+          "meanRhPct": 77.5
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": -7.9,
+          "meanMaxTempC": 4.4,
+          "meanSolarKwhM2": 6.18,
+          "meanWindMs": 3.53,
+          "meanRhPct": 62.1
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": -0.9,
+          "meanMaxTempC": 10.4,
+          "meanSolarKwhM2": 6.73,
+          "meanWindMs": 3.44,
+          "meanRhPct": 54.6
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": 2.1,
+          "meanMaxTempC": 16.4,
+          "meanSolarKwhM2": 7.07,
+          "meanWindMs": 3.37,
+          "meanRhPct": 54.7
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": 6.2,
+          "meanMaxTempC": 21.0,
+          "meanSolarKwhM2": 6.53,
+          "meanWindMs": 3.09,
+          "meanRhPct": 58.4
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": 6.0,
+          "meanMaxTempC": 20.5,
+          "meanSolarKwhM2": 6.34,
+          "meanWindMs": 2.87,
+          "meanRhPct": 62.2
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": 2.1,
+          "meanMaxTempC": 16.6,
+          "meanSolarKwhM2": 6.01,
+          "meanWindMs": 3.01,
+          "meanRhPct": 57.8
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": -4.1,
+          "meanMaxTempC": 7.9,
+          "meanSolarKwhM2": 5.1,
+          "meanWindMs": 3.26,
+          "meanRhPct": 53.0
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": -11.5,
+          "meanMaxTempC": 1.9,
+          "meanSolarKwhM2": 4.01,
+          "meanWindMs": 3.2,
+          "meanRhPct": 56.0
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": -16.8,
+          "meanMaxTempC": -3.3,
+          "meanSolarKwhM2": 3.09,
+          "meanWindMs": 3.44,
+          "meanRhPct": 65.0
+        }
+      ]
+    },
+    "siachen_type": {
+      "id": "siachen_type",
+      "name": "Siachen Forward Post (5,400m)",
+      "elevation": 5400,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": -27.6,
+          "meanMaxTempC": -20.7,
+          "meanSolarKwhM2": 2.98,
+          "meanWindMs": 2.52,
+          "meanRhPct": 87.2
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": -26.2,
+          "meanMaxTempC": -18.6,
+          "meanSolarKwhM2": 4.14,
+          "meanWindMs": 2.76,
+          "meanRhPct": 90.3
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": -22.1,
+          "meanMaxTempC": -13.9,
+          "meanSolarKwhM2": 5.5,
+          "meanWindMs": 2.65,
+          "meanRhPct": 90.1
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": -18.3,
+          "meanMaxTempC": -9.7,
+          "meanSolarKwhM2": 6.58,
+          "meanWindMs": 2.2,
+          "meanRhPct": 82.5
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": -13.1,
+          "meanMaxTempC": -4.7,
+          "meanSolarKwhM2": 6.69,
+          "meanWindMs": 2.04,
+          "meanRhPct": 76.8
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": -9.1,
+          "meanMaxTempC": -0.9,
+          "meanSolarKwhM2": 6.94,
+          "meanWindMs": 1.9,
+          "meanRhPct": 73.8
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": -4.5,
+          "meanMaxTempC": 3.0,
+          "meanSolarKwhM2": 6.73,
+          "meanWindMs": 1.94,
+          "meanRhPct": 74.2
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": -4.3,
+          "meanMaxTempC": 2.8,
+          "meanSolarKwhM2": 6.44,
+          "meanWindMs": 1.82,
+          "meanRhPct": 74.3
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": -7.9,
+          "meanMaxTempC": -0.3,
+          "meanSolarKwhM2": 5.86,
+          "meanWindMs": 2.01,
+          "meanRhPct": 69.6
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": -15.3,
+          "meanMaxTempC": -7.9,
+          "meanSolarKwhM2": 4.44,
+          "meanWindMs": 2.28,
+          "meanRhPct": 72.2
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": -21.9,
+          "meanMaxTempC": -14.3,
+          "meanSolarKwhM2": 3.52,
+          "meanWindMs": 2.21,
+          "meanRhPct": 74.3
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": -25.7,
+          "meanMaxTempC": -18.8,
+          "meanSolarKwhM2": 2.75,
+          "meanWindMs": 2.45,
+          "meanRhPct": 82.3
+        }
+      ]
+    },
+    "tezpur": {
+      "id": "tezpur",
+      "name": "Tezpur / Assam Sector (Hot & Humid)",
+      "elevation": 48,
+      "months": [
+        {
+          "month": 1,
+          "label": "Jan",
+          "meanMinTempC": 12.8,
+          "meanMaxTempC": 24.3,
+          "meanSolarKwhM2": 3.42,
+          "meanWindMs": 1.68,
+          "meanRhPct": 71.4
+        },
+        {
+          "month": 2,
+          "label": "Feb",
+          "meanMinTempC": 14.1,
+          "meanMaxTempC": 26.6,
+          "meanSolarKwhM2": 3.93,
+          "meanWindMs": 2.03,
+          "meanRhPct": 63.8
+        },
+        {
+          "month": 3,
+          "label": "Mar",
+          "meanMinTempC": 18.5,
+          "meanMaxTempC": 31.7,
+          "meanSolarKwhM2": 4.75,
+          "meanWindMs": 2.53,
+          "meanRhPct": 56.9
+        },
+        {
+          "month": 4,
+          "label": "Apr",
+          "meanMinTempC": 22.0,
+          "meanMaxTempC": 34.2,
+          "meanSolarKwhM2": 5.07,
+          "meanWindMs": 2.65,
+          "meanRhPct": 61.5
+        },
+        {
+          "month": 5,
+          "label": "May",
+          "meanMinTempC": 24.6,
+          "meanMaxTempC": 34.1,
+          "meanSolarKwhM2": 4.59,
+          "meanWindMs": 2.62,
+          "meanRhPct": 69.7
+        },
+        {
+          "month": 6,
+          "label": "Jun",
+          "meanMinTempC": 26.6,
+          "meanMaxTempC": 33.5,
+          "meanSolarKwhM2": 4.18,
+          "meanWindMs": 2.26,
+          "meanRhPct": 80.1
+        },
+        {
+          "month": 7,
+          "label": "Jul",
+          "meanMinTempC": 27.2,
+          "meanMaxTempC": 33.6,
+          "meanSolarKwhM2": 4.58,
+          "meanWindMs": 2.08,
+          "meanRhPct": 81.5
+        },
+        {
+          "month": 8,
+          "label": "Aug",
+          "meanMinTempC": 26.9,
+          "meanMaxTempC": 33.2,
+          "meanSolarKwhM2": 4.48,
+          "meanWindMs": 2.22,
+          "meanRhPct": 82.7
+        },
+        {
+          "month": 9,
+          "label": "Sep",
+          "meanMinTempC": 26.4,
+          "meanMaxTempC": 33.3,
+          "meanSolarKwhM2": 4.57,
+          "meanWindMs": 1.9,
+          "meanRhPct": 80.4
+        },
+        {
+          "month": 10,
+          "label": "Oct",
+          "meanMinTempC": 23.3,
+          "meanMaxTempC": 31.2,
+          "meanSolarKwhM2": 4.06,
+          "meanWindMs": 1.9,
+          "meanRhPct": 79.8
+        },
+        {
+          "month": 11,
+          "label": "Nov",
+          "meanMinTempC": 17.8,
+          "meanMaxTempC": 28.5,
+          "meanSolarKwhM2": 4.16,
+          "meanWindMs": 1.9,
+          "meanRhPct": 74.8
+        },
+        {
+          "month": 12,
+          "label": "Dec",
+          "meanMinTempC": 14.2,
+          "meanMaxTempC": 25.5,
+          "meanSolarKwhM2": 3.57,
+          "meanWindMs": 1.76,
+          "meanRhPct": 74.7
+        }
+      ]
+    }
+  }
+}

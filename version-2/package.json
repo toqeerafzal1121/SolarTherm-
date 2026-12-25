@@ -1,0 +1,20 @@
+{
+  "name": "solartherm-platform",
+  "version": "2.0.0",
+  "description": "SOLARTHERM: High-Altitude Thermal Shelter Digital Twin, NASA POWER ML Weather Predictor & Air-Gapped LLM Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/verify_all.js"
+  },
+  "keywords": [
+    "solartherm",
+    "drdo",
+    "thermal-shelter",
+    "passive-solar",
+    "ladakh",
+    "transient-thermal-modeling"
+  ],
+  "author": "SOLARTHERM Engineering Team",
+  "license": "MIT"
+}
